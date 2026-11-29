@@ -105,7 +105,7 @@ Frontend (`frontend/.env`): `VITE_API_URL=http://localhost:5000/api`, `VITE_SOCK
 |---|---|---|
 | Admin | `admin@campus.edu` | `Admin@123` |
 | Faculty | `rajesh.verma@campus.edu` (also `anita.sharma@…`, `vikram.singh@…`) | `Faculty@123` |
-| Student | `aarav.mehta@campus.edu` (also `diya.patel@…`, `kabir.khanna@…`, `isha.reddy@…`, `rohan.gupta@…`) | `Student@123` |
+| Student | `aarav.harit@campus.edu` (also `diya.patel@…`, `kabir.khanna@…`, `isha.reddy@…`, `rohan.gupta@…`) | `Student@123` |
 
 Seed data: 1 admin, 3 faculty, 5 students, 4 courses (CS101, CS201, MA101, PH101), enrolments, 112 attendance records over 8 weekdays, 4 announcements. Passwords are hashed with bcrypt during seeding.
 

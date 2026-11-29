@@ -250,7 +250,7 @@
           ]
         },
         {
-          "name": "Login - Student (Aarav Mehta)",
+          "name": "Login - Student (Aarav Harit)",
           "request": {
             "method": "POST",
             "header": [
@@ -275,7 +275,7 @@
             "description": "",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"email\": \"aarav.mehta@campus.edu\",\n  \"password\": \"Student@123\"\n}",
+              "raw": "{\n  \"email\": \"aarav.harit@campus.edu\",\n  \"password\": \"Student@123\"\n}",
               "options": {
                 "raw": {
                   "language": "json"

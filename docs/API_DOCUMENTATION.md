@@ -155,7 +155,7 @@ Errors: 400 (validation, missing `course` for course target), 401, 403 (student;
 
 Student-wise **200**:
 ```json
-{ "data": [ { "studentId": "...", "studentName": "Aarav Mehta", "rollNumber": "CS2021001", "courseId": "...", "courseCode": "CS101", "courseName": "Data Structures", "totalClasses": 8, "attended": 7, "percentage": 87.5 } ] }
+{ "data": [ { "studentId": "...", "studentName": "Aarav Harit", "rollNumber": "CS2021001", "courseId": "...", "courseCode": "CS101", "courseName": "Data Structures", "totalClasses": 8, "attended": 7, "percentage": 87.5 } ] }
 ```
 Enrolment **200**: `{ "data": { "courses": [ { "courseCode", "courseName", "faculty", "enrolledStudents" } ], "summary": { "totalCourses", "totalEnrolments", "averagePerCourse", "unassignedCourses" }, "byDepartment": [ { "department", "enrolments" } ] } }`
 Errors: 401, 403 (student on report routes; faculty requesting a course not assigned to them).

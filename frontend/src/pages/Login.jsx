@@ -8,7 +8,7 @@ import { homeFor } from '../components/ProtectedRoute';
 const DEMO = [
   { role: 'Admin', email: 'admin@campus.edu', password: 'Admin@123' },
   { role: 'Faculty', email: 'rajesh.verma@campus.edu', password: 'Faculty@123' },
-  { role: 'Student', email: 'aarav.mehta@campus.edu', password: 'Student@123' },
+  { role: 'Student', email: 'aarav.harit@campus.edu', password: 'Student@123' },
 ];
 
 export default function Login() {

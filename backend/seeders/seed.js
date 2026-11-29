@@ -40,7 +40,7 @@ async function seed() {
 
   const students = [];
   const studentData = [
-    ['Aarav Mehta', 'aarav.mehta@campus.edu', 'CS2021001', 'Computer Science'],
+    ['Aarav Harit', 'aarav.harit@campus.edu', 'CS2021001', 'Computer Science'],
     ['Diya Patel', 'diya.patel@campus.edu', 'CS2021002', 'Computer Science'],
     ['Kabir Khanna', 'kabir.khanna@campus.edu', 'CS2021003', 'Computer Science'],
     ['Isha Reddy', 'isha.reddy@campus.edu', 'MA2021001', 'Mathematics'],
@@ -85,7 +85,7 @@ async function seed() {
   console.log('\nDemo credentials:');
   console.log('  Admin   : admin@campus.edu          / Admin@123');
   console.log('  Faculty : rajesh.verma@campus.edu   / Faculty@123  (also anita.sharma@..., vikram.singh@...)');
-  console.log('  Student : aarav.mehta@campus.edu    / Student@123  (also diya.patel@..., kabir.khanna@..., isha.reddy@..., rohan.gupta@...)');
+  console.log('  Student : aarav.harit@campus.edu    / Student@123  (also diya.patel@..., kabir.khanna@..., isha.reddy@..., rohan.gupta@...)');
   await mongoose.disconnect();
 }
 

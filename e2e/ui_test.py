@@ -48,9 +48,9 @@ with sync_playwright() as p:
 
     def t_student_crud():
         admin.click("text=Students >> nth=0"); admin.get_by_role("link", name="Students").click()
-        expect(admin.get_by_text("Aarav Mehta")).to_be_visible()
+        expect(admin.get_by_text("Aarav Harit")).to_be_visible()
         admin.get_by_placeholder("Search students").fill("diya")
-        expect(admin.get_by_text("Diya Patel")).to_be_visible(); expect(admin.get_by_text("Aarav Mehta")).to_have_count(0)
+        expect(admin.get_by_text("Diya Patel")).to_be_visible(); expect(admin.get_by_text("Aarav Harit")).to_have_count(0)
         admin.get_by_placeholder("Search students").fill("")
         admin.get_by_role("button", name="Add student").click()
         m = admin.get_by_role("dialog")
@@ -91,10 +91,10 @@ with sync_playwright() as p:
         expect(sel.locator("option")).to_have_count(5)
         sel.select_option(index=4)
         expect(admin.get_by_text("No students enrolled yet.")).to_be_visible()
-        admin.get_by_text("Aarav Mehta").click()
+        admin.get_by_text("Aarav Harit").click()
         admin.get_by_role("button", name=re.compile("Enrol selected \\(1\\)")).click()
         expect(admin.get_by_text("1 student(s) enrolled")).to_be_visible()
-        admin.get_by_role("row", name=re.compile("Aarav")).get_by_role("button", name="Remove").click()
+        admin.get_by_role("row", name=re.compile("Aarav Harit")).get_by_role("button", name="Remove").click()
         admin.get_by_role("dialog").get_by_role("button", name="Remove").click()
         expect(admin.get_by_text("No students enrolled yet.")).to_be_visible()
     check("admin: enrol and remove a student on the new course", t_enrol)
@@ -108,7 +108,7 @@ with sync_playwright() as p:
 
     def t_reports():
         admin.get_by_role("link", name="Reports").click()
-        expect(admin.get_by_role("cell", name="Aarav Mehta").first).to_be_visible()
+        expect(admin.get_by_role("cell", name="Aarav Harit").first).to_be_visible()
         admin.get_by_label("Show only students below 75%").check() if False else admin.get_by_text("Show only students below 75%").click()
         admin.wait_for_timeout(600)
         admin.get_by_role("button", name="Course-wise attendance").click()
@@ -125,7 +125,7 @@ with sync_playwright() as p:
     check("faculty logs in; dashboard shows 2 assigned courses", t_fac_login)
 
     def t_stu_login():
-        login(stu, "aarav.mehta@campus.edu", "Student@123"); expect(stu).to_have_url(BASE + "/student")
+        login(stu, "aarav.harit@campus.edu", "Student@123"); expect(stu).to_have_url(BASE + "/student")
         stu.screenshot(path="/home/claude/e2e/student_dashboard.png")
     check("student logs in", t_stu_login)
 
@@ -137,8 +137,8 @@ with sync_playwright() as p:
         fac.get_by_role("link", name="Mark Attendance").click()
         # find a date with no attendance: today (seed only covers past weekdays); if weekend still fine for API
         fac.get_by_label("Course").select_option(index=0)
-        expect(fac.get_by_text("Aarav Mehta")).to_be_visible()
-        fac.get_by_role("group", name="Attendance for Aarav Mehta").get_by_role("button", name="Absent").click()
+        expect(fac.get_by_text("Aarav Harit")).to_be_visible()
+        fac.get_by_role("group", name="Attendance for Aarav Harit").get_by_role("button", name="Absent").click()
         fac.get_by_role("button", name="Save attendance").click()
         expect(fac.get_by_text(re.compile("Attendance saved \\(4 new"))).to_be_visible()
         expect(fac.get_by_text("Already recorded").first).to_be_visible()
